@@ -1,0 +1,98 @@
+﻿body {
+    background-color: #f1f5f9;
+    min-height: 100vh;
+    color: #1e293b;
+}
+
+.verify-wrapper {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.verify-header {
+    background: linear-gradient(135deg, #0B0521 0%, #1e1b4b 100%);
+    color: #ffffff;
+}
+
+.status-banner {
+    border-radius: 0.75rem;
+    padding: 0.85rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.status-vigente {
+    background-color: #dcfce7;
+    border: 1px solid #86efac;
+    color: #166534;
+}
+
+.status-culminado {
+    background-color: #e2e8f0;
+    border: 1px solid #cbd5e1;
+    color: #334155;
+}
+
+.status-anulado {
+    background-color: #fee2e2;
+    border: 1px solid #fca5a5;
+    color: #991b1b;
+}
+
+.info-box {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.5rem;
+    padding: 0.55rem 0.75rem;
+    height: 100%;
+}
+
+.info-label {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: #64748b;
+    font-weight: 600;
+}
+
+/* Alertas SweetAlert2 personalizadas para Verificación QR */
+.swal-permiso-anulado {
+    background-color: #b91c1c !important;
+    color: #ffffff !important;
+    border-radius: 1rem !important;
+    border: 2px solid #f87171 !important;
+}
+
+    .swal-permiso-anulado .swal2-title {
+        color: #ffffff !important;
+        font-size: 1.35rem !important;
+    }
+
+    .swal-permiso-anulado .swal2-icon.swal2-error {
+        border-color: #ffffff !important;
+        color: #ffffff !important;
+    }
+
+        .swal-permiso-anulado .swal2-icon.swal2-error [class^='swal2-x-mark-line'] {
+            background-color: #ffffff !important;
+        }
+
+.swal-permiso-culminado {
+    background-color: #d97706 !important;
+    color: #ffffff !important;
+    border-radius: 1rem !important;
+    border: 2px solid #fcd34d !important;
+}
+
+    .swal-permiso-culminado .swal2-title {
+        color: #ffffff !important;
+        font-size: 1.35rem !important;
+    }
+
+    .swal-permiso-culminado .swal2-icon.swal2-warning {
+        border-color: #ffffff !important;
+        color: #ffffff !important;
+    }

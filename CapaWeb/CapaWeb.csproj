@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>2feda90f-c2c4-4002-9592-60362ea06fbe</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CapaApplication\CapaApplication.csproj" />
+    <ProjectReference Include="..\CapaInfrastructure\CapaInfrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
