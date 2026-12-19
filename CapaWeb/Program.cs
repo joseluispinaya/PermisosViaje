@@ -68,7 +68,10 @@ builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationSc
         };
     });
 
-builder.Services.AddAuthorization();
+// builder.Services.AddAuthorization();
+
+builder.Services.AddAuthorizationBuilder()
+    .AddPolicy("SoloResponsable", policy => policy.RequireClaim("IdRol", "1"));
 
 var app = builder.Build();
 

@@ -22,6 +22,7 @@ public static class DependencyInjection
         services.AddScoped<IPasswordHelper, PasswordHelper>();
         services.AddScoped<IFileStorage, FileStorage>();
         services.AddScoped<IUsuarioRepository, UsuarioRepository>();
+        services.AddScoped<IPersonaRepository, PersonaRepository>();
 
         // Aquí registraremos los Repositorios a medida que los creemos:
         // services.AddScoped<IUsuarioRepository, UsuarioRepository>();

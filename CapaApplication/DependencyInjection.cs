@@ -9,7 +9,9 @@ public static class DependencyInjection
     {
         // Aquí registraremos los Services a medida que los creemos:
         services.AddScoped<AuthService>();
-        // services.AddScoped<PermisoService>();
+        services.AddScoped<PersonaService>();
+        services.AddScoped<UsuarioService>();
+        // services.AddScoped<UsuarioService>();
 
         return services;
     }
